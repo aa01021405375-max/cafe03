@@ -211,6 +211,46 @@ const menuItems = [
       'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85',
     alt: '제철 과일을 올린 디저트',
   },
+  {
+    number: '05',
+    name: '바닐라 빈 라떼',
+    english: 'VANILLA BEAN LATTE',
+    description: '천연 바닐라 빈과 고소한 우유가 어우러진 라떼',
+    price: '7,500',
+    image:
+      'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85',
+    alt: '바닐라 향이 은은한 커피',
+  },
+  {
+    number: '06',
+    name: '카페 아인슈페너',
+    english: 'CAFÉ EINSPÄNNER',
+    description: '진한 에스프레소 위에 부드러운 수제 크림',
+    price: '8,000',
+    image:
+      'https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=85',
+    alt: '크림을 올린 에스프레소 음료',
+  },
+  {
+    number: '07',
+    name: '오렌지 블라썸 콜드브루',
+    english: 'ORANGE BLOSSOM COLD BREW',
+    description: '시트러스의 산뜻함을 더한 부드러운 콜드브루',
+    price: '7,800',
+    image:
+      'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=85',
+    alt: '시원하게 즐기는 콜드브루 커피',
+  },
+  {
+    number: '08',
+    name: '오늘의 핸드드립',
+    english: 'TODAY’S POUR OVER',
+    description: '오늘의 싱글 오리진을 천천히 내려낸 한 잔',
+    price: '8,500',
+    image:
+      'https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=85',
+    alt: '핸드드립 방식으로 커피를 내리는 모습',
+  },
 ]
 
 const navigation = [
