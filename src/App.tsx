@@ -20,6 +20,8 @@ type QuotePayload = {
 const stocks = [
   { symbol: 'AAPL', name: 'Apple Inc.' },
   { symbol: 'MSFT', name: 'Microsoft Corp.' },
+  { symbol: 'VWAGY', name: '람보르기니 모회사 · Volkswagen AG' },
+  { symbol: 'META', name: 'Meta Platforms, Inc.' },
 ] as const
 
 const finnhubApiKey = import.meta.env.VITE_FINNHUB_API_KEY
